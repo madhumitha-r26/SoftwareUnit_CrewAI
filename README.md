@@ -77,3 +77,16 @@ Enter a project idea when prompted. The generated documentation and implementati
 - `tasks.py` defines task prompts, dependencies, and output locations.
 - `tools.py` configures the file-writing tool used to generate artifacts.
 - `output/` contains generated project artifacts.
+
+
+## Screenshots
+
+**Project Name**: Task Management System
+
+![alt text](<Screenshots/Command line execution-1.png>) 
+![alt text](<Screenshots/Command line execution-2.png>) 
+![alt text](<Screenshots/Command line execution-3.png>) 
+![alt text](<Screenshots/Command line execution-4.png>) 
+![alt text](<Screenshots/Generated Application Output-1.png>) 
+![alt text](<Screenshots/Generated Application Output-2.png>) 
+![alt text](<Screenshots/Generated Application Output-3.png>)

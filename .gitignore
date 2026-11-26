@@ -1,5 +1,7 @@
 __pycache__
 
+.env
+
 sw_unit
 
-.env
+node_modules
